@@ -3,12 +3,13 @@
 + 测试 Ruyi 0.56.0 测试版本提交测试报告，更新 0.54.0 版本报告
     + [!106 Update 0.54.0 related vscode version code](https://gitee.com/yunxiangluo/ruyisdk-test/pulls/106)
     + [!107 Add 0.56.0 test report](https://gitee.com/yunxiangluo/ruyisdk-test/pulls/107)
-+ ruyisdk-website 仓库审核 5 个 pr
++ ruyisdk-website 仓库审核 6 个 pr
     + [docs(news): add news submission SOP #653](https://github.com/ruyisdk/ruyisdk-website/pull/653)
     + [docs(news): add news contribution guide #654](https://github.com/ruyisdk/ruyisdk-website/pull/654)
     + [Update product introduction #659](https://github.com/ruyisdk/ruyisdk-website/pull/659)
     + [pages(news): add RISC-V Summit China 2026 event article #674](https://github.com/ruyisdk/ruyisdk-website/pull/674)
     + [feat(downloads): introduce RuyiSDK 2026.12 release page and news #675](https://github.com/ruyisdk/ruyisdk-website/pull/675)
+    + [docs: add the VSCodium-based RuyiSDK IDE guide and CoreMark examples (I18N) #676](https://github.com/ruyisdk/ruyisdk-website/pull/676)
 + ruyisdk-website 仓库提交 13 个 pr
     + [refactor(device): import the device layer from ruyi-imager-core #662](https://github.com/ruyisdk/ruyisdk-website/pull/662)
     + [components(home): unify partner logo responsive sizing #616](https://github.com/ruyisdk/ruyisdk-website/pull/616)
