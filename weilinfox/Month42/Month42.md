@@ -9,7 +9,7 @@
     + [Update product introduction #659](https://github.com/ruyisdk/ruyisdk-website/pull/659)
     + [pages(news): add RISC-V Summit China 2026 event article #674](https://github.com/ruyisdk/ruyisdk-website/pull/674)
     + [feat(downloads): introduce RuyiSDK 2026.12 release page and news #675](https://github.com/ruyisdk/ruyisdk-website/pull/675)
-+ ruyisdk-website 仓库提交 12 个 pr
++ ruyisdk-website 仓库提交 13 个 pr
     + [refactor(device): import the device layer from ruyi-imager-core #662](https://github.com/ruyisdk/ruyisdk-website/pull/662)
     + [components(home): unify partner logo responsive sizing #616](https://github.com/ruyisdk/ruyisdk-website/pull/616)
     + [layout: unify page spacing and back-to-top positioning #617](https://github.com/ruyisdk/ruyisdk-website/pull/617)
@@ -22,6 +22,7 @@
     + [Fix/downloads 2026.12 followup #678](https://github.com/ruyisdk/ruyisdk-website/pull/678)
     + [build(downloads): load 2026.12 TOML manifest at build time #679](https://github.com/ruyisdk/ruyisdk-website/pull/679)
     + [components(codeblock): support wrapLongLines and enable on downloads page #680](https://github.com/ruyisdk/ruyisdk-website/pull/680)
+    + [config(seo): use WebP logo for default og:image #681](https://github.com/ruyisdk/ruyisdk-website/pull/681)
 + packages-index 仓库提交 23 个 pr
     + [board-image/armbian-orangepi-rv2-minimal: bump to version 26.11.0-trunk.137 #244](https://github.com/ruyisdk/packages-index/pull/244)
     + [board-image/armbian-starfive-visionfive2-minimal: bump to version 26.11.0-trunk.137 #245](https://github.com/ruyisdk/packages-index/pull/245)
