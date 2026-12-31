@@ -3,6 +3,7 @@
 + 测试 Ruyi 0.56.0 测试版本提交测试报告，更新 0.54.0 版本报告
     + [!106 Update 0.54.0 related vscode version code](https://gitee.com/yunxiangluo/ruyisdk-test/pulls/106)
     + [!107 Add 0.56.0 test report](https://gitee.com/yunxiangluo/ruyisdk-test/pulls/107)
+    + [!108 Update VSCodium IDE test result for 0.56.0](https://gitee.com/yunxiangluo/ruyisdk-test/pulls/108)
 + ruyisdk-website 仓库审核 6 个 pr
     + [docs(news): add news submission SOP #653](https://github.com/ruyisdk/ruyisdk-website/pull/653)
     + [docs(news): add news contribution guide #654](https://github.com/ruyisdk/ruyisdk-website/pull/654)
